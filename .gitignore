@@ -1,0 +1,12 @@
+.venv/
+.uv-cache/
+.pre-commit-cache/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+*.pem
+*.key
+*.db
+*.duckdb
+*.sqlite*
